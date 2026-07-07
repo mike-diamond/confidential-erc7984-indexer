@@ -9,6 +9,14 @@ behind silent nulls or fake zeros.
 
 See [DECISIONS.md](./DECISIONS.md) for the reasoning and trade-offs.
 
+## Demo
+
+![Confidential ERC-7984 indexer read API](./demo/demo.gif)
+
+Recorded live against Sepolia. `alice->bob` was decrypted via an ACL delegation (the indexer is not
+a party to it); everything is cleartext with an explicit `state`. The delegation -> backfill flip
+(`noRights` -> `decrypted`) is the two-phase demo in the Sepolia section below.
+
 ## How it works
 
 - **Ingestion** (Ponder): tracks `ConfidentialTransfer` (shield = mint, unshield = burn),
