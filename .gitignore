@@ -1,0 +1,15 @@
+node_modules/
+.ponder/
+generated/
+.env
+.env.local
+*.log
+dist/
+.idea
+
+# contracts (hardhat) build output
+contracts/node_modules/
+contracts/artifacts/
+contracts/cache/
+contracts/typechain-types/
+contracts/fhevmTemp/

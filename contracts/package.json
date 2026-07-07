@@ -1,0 +1,24 @@
+{
+  "name": "confidential-erc7984-contracts",
+  "private": true,
+  "description": "Deployable ERC-7984 confidential wrapper + seed script for the indexer demo (manual Sepolia path)",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run deploy/deploy.ts --network sepolia",
+    "seed": "hardhat run scripts/seed.ts --network sepolia"
+  },
+  "devDependencies": {
+    "@fhevm/hardhat-plugin": "0.4.2",
+    "@fhevm/mock-utils": "^0.4.2",
+    "@fhevm/solidity": "0.11.1",
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "@openzeppelin/confidential-contracts": "0.5.1",
+    "@openzeppelin/contracts": "^5.1.0",
+    "@zama-fhe/relayer-sdk": "0.4.1",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.0",
+    "hardhat": "^2.26.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.0"
+  }
+}
